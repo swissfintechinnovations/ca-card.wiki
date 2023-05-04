@@ -1,14 +1,7 @@
-<p align="center">
-<!-- ![SFTI_Banner](https://user-images.githubusercontent.com/116151702/232762217-ac254483-0d25-4234-857b-376ff8dbb1e7.png) -->
-<!-- ![ca](https://user-images.githubusercontent.com/116151702/232762260-30dd8e5d-0786-4211-95d6-91f92d71d6c4.jpeg) -->
-
-<!--img src="https://user-images.githubusercontent.com/116151702/232762217-ac254483-0d25-4234-857b-376ff8dbb1e7.png" /-->
-<img src="https://user-images.githubusercontent.com/116151702/232762260-30dd8e5d-0786-4211-95d6-91f92d71d6c4.jpeg" width="500" />
-</p>
-
+![SFTI_Banner](https://user-images.githubusercontent.com/116151702/232762217-ac254483-0d25-4234-857b-376ff8dbb1e7.png)
+![ca-card](https://user-images.githubusercontent.com/116151702/236238368-23d8fd0e-72ba-4e1f-be50-ca675bab203e.png)
 
 ***
-
 
 Welcome to the ca-card wiki!
 Please use the <b>menu to the right</b> to navigate through the available content.
