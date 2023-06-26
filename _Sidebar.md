@@ -10,10 +10,3 @@
 
 **Documentation**
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-card/wiki/Swagger-Editor)
-
-**Repo Wikis**
-- [General Wiki](https://github.com/swissfintechinnovations/.github/wiki)
-- [ca-mortgage Wiki](https://github.com/swissfintechinnovations/ca-mortgage/wiki)
-- [ca-payment Wiki](https://github.com/swissfintechinnovations/ca-payment/wiki)
-- [ca-card Wiki](https://github.com/swissfintechinnovations/ca-card/wiki)
-- [ca-wealth Wiki](https://github.com/swissfintechinnovations/ca-wealth/wiki)
