@@ -10,7 +10,7 @@
 - [Release Management](https://github.com/swissfintechinnovations/ca-card/wiki/Release-Management)
 
 **Versioning Management**
-- [Versioning Management](https://github.com/swissfintechinnovations/ca-card/wiki/Versioning-Management)
+- [Versioning Management](https://github.com/swissfintechinnovations/ca-card/wiki/Version-Management)
 - [Versioning Roadmap](https://github.com/swissfintechinnovations/ca-card/wiki/Versioning-Roadmap)
 
 
