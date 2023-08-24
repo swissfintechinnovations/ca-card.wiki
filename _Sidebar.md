@@ -11,5 +11,6 @@
 - [API Responses and HTTP Response Codes](https://github.com/swissfintechinnovations/.github/wiki/API-Responses-and-HTTP-Response-Codes)
 - [API Versioning](https://github.com/swissfintechinnovations/.github/wiki/API-Versioning)
 
-
+<!---
 **Documentation**
+-->
