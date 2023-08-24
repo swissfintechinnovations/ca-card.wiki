@@ -8,7 +8,7 @@
 - [Use Cases](https://github.com/swissfintechinnovations/ca-card/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-card/wiki/Workflows)
 
-**Versioning Management**
+**Version Management**
 - [Version Management](https://github.com/swissfintechinnovations/ca-card/wiki/Release-Management)
 - [Planning](https://github.com/swissfintechinnovations/ca-card/wiki/Planning)
 - [Roadmap](https://github.com/swissfintechinnovations/ca-card/wiki/Roadmap)
