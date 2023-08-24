@@ -10,8 +10,8 @@
 - [Release Management](https://github.com/swissfintechinnovations/ca-card/wiki/Release-Management)
 
 **Versioning Management**
-- [Versioning Management](https://github.com/swissfintechinnovations/ca-card/wiki/Planning)
-- [Versioning Roadmap](https://github.com/swissfintechinnovations/ca-card/wiki/Roadmap)
+- [Planning](https://github.com/swissfintechinnovations/ca-card/wiki/Planning)
+- [Roadmap](https://github.com/swissfintechinnovations/ca-card/wiki/Roadmap)
 
 
 **Common Implementation Guidelines**
