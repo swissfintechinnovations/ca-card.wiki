@@ -3,7 +3,7 @@
 
 **API specific Information**
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-card/wiki/Swagger-Editor)
-- [Card API Description](https://github.com/swissfintechinnovations/ca-card/wiki/Mortgage-API-Description)
+- [API Description](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Description)
 - [Overview](https://github.com/swissfintechinnovations/ca-card/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-card/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-card/wiki/Workflows)
