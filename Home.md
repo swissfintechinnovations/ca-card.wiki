@@ -3,8 +3,7 @@
 
 ***
 
-Welcome to the ca-card wiki!
-Please use the <b>menu to the right</b> to navigate through the available content.
+Welcome to the ca-card wiki! Please use the <b>menu to the right</b> to navigate through the available content.
 
 
 Important notice: The <b>Common Implementation Guidelines</b> links point to resources stored at an overarching wiki, so don't be confused when the menu to the right changes as soon as you klick one of the mentioned links. 
