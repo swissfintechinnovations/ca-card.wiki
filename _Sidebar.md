@@ -9,7 +9,6 @@
 - [Workflows](https://github.com/swissfintechinnovations/ca-card/wiki/Workflows)
 
 **Version Management**
-- [Version Management](https://github.com/swissfintechinnovations/ca-card/wiki/Release-Management)
 - [Planning](https://github.com/swissfintechinnovations/ca-card/wiki/Planning)
 - [Roadmap](https://github.com/swissfintechinnovations/ca-card/wiki/Roadmap)
 
