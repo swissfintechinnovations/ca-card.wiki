@@ -1,6 +1,6 @@
 # Structure of the API
 From an API modelling point of view, a Matryoshka approach is chosen here.
-![API Structure](https://github.com/swissfintechinnovations/ca-card/blob/ec8be2b2fd3be2be971319cf574a495fca18a960/Card-API.png)
+![API Structure](https://github.com/swissfintechinnovations/ca-card/blob/4a1b6198464dbe7877092c3109ae6dcfb84548ba/Card-API.png)
 
 ## Level 1
 Read only Card overview, read only PFM/BFM
