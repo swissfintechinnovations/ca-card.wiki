@@ -1,1 +1,1 @@
-This section of the wiki holds information about the Card API.
+This section of the wiki holds specific information about the Card API.
