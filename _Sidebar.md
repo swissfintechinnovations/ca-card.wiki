@@ -2,7 +2,6 @@
 - [Home](https://github.com/swissfintechinnovations/ca-card/wiki)
 
 **API specific Information**
-- [Introduction](https://github.com/swissfintechinnovations/ca-card/wiki/Introduction)
 - [Overview](https://github.com/swissfintechinnovations/ca-card/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-card/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-card/wiki/Workflows)
