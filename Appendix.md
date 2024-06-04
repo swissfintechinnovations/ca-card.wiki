@@ -9,3 +9,33 @@ This chapter contains a brief description of the most important roles for scheme
 ![Rollenverständnis im Kartengeschäft_2](https://github.com/swissfintechinnovations/ca-card/assets/141315380/7b411dc0-4c93-4007-a3b7-494728d5a7d1)
 
 Depending on the provider, some roles might be covered by the same organization.
+
+## Cardholder:
+* Uses the payment card as payment instrument.
+* Has a contractual relationship with the issuer.
+
+## Distribution Partner:
+* Is selling cards legally offered by issuers to cardholders by using his own brand.
+* Does not directly own the data about payment cards and transactions. But access to these data can be possible based on the contractual setup between issuer and cardholder without an explicit con-sent of the cardholder.
+* Can take over some duties and obligations for the card issuing, depending on the contract with the card issuer.
+
+## Card Issuer:
+* Bank or other organization which is legally issuing a payment card under a certain payment scheme (e.g. Mastercard, Visa, American Express, others) to cardholders. 
+* Is responsible that payment cards and the issuer-side processing follow the rules of the payment scheme.
+* Manages the payment cards of cardholders, authorizes transactions, and guarantees towards the scheme and acquirer the payment of valid authorizations.
+* Is directly the owner of data about payment cards and transactions.
+* Card issuers in Switzerland are for example banks, Cembra, Swisscard, Viseca Card Services.
+
+## Card Service Provider:
+* Is operating the card and transaction processing on behalf of the card issuer. 
+* Has a contract with the card issuer. 
+* Can cover many parts of scheme and legal regulations as service for the card issuer. 
+* Card Service Providers in Switzerland are for example UBS Card Center, SIX, Viseca Payment Ser-vices.
+
+## Processor: 
+* Provides services for the card service provider related to the card management and transaction pro-cessing. 
+* Has a contract with the Card Service Provider. 
+
+## Embosser:
+* Is producing the physical card upon request of the card issuer.
+* Has a contract with the card issuer. 
