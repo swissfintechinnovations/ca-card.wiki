@@ -16,7 +16,7 @@ Transactions can include various types of payments, such as retail purchases, on
 | Identifier | Description |
 | -------- | ------- |
 | PFM/BFM | Aggregation of transactions for cards from different issuers to make evaluations on spending behavior, budget, ecological footprint or more.<br>Limitation: Account-based transactions are not taken into account.<br>Challenge with these endpoints: incomplete view of card account transactions. |
-| Card overview| Aggregation of cards and associated tokens from different issuers for display<br>Restriction: Structure of cards in an account or customer relationship is not easily traceable. |
+| Card overview| Aggregation of cards and associated tokens from different issuers for display.<br>Restriction: Structure of cards in an account or customer relationship is not easily traceable. |
 
 # Remarks
 
