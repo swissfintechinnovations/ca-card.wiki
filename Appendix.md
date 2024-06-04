@@ -93,5 +93,28 @@ Matching between authorization, update and transaction
 >
 >In solchen Fällen ist es wichtig, sicherzustellen, dass die autorisierten Transaktionen mit der endgül-tigen Buchung übereinstimmen und zur Buchung zugeordnet werden können.
 
-## xxx
+This use case is mapped differently in the transaction data depending on the card service provider. 
+
+## Reversal /  Chargeback
+
+A **reversal** refers to the reversal of an already authorized transaction. This can occur for various reasons, e.g. due to an error in the transaction (if a transaction was accidentally double-booked), fraudulent activity or a customer request. The reversal reverses the original transaction and the funds are credited back to the sender's account. 
+
+**Use case**: Matching between two authorizations. In such cases, it is important to be able to correctly assign the original and former authorized transaction to the authorized transaction for the reversal.
+
+## Credit note
+
+Matching between two transactions
+
+A credit note is a transaction in which funds are transferred to the recipient's account. Matching between two transactions can occur in this context if, for example, a repayment or refund is made for a previously authorized transaction.
+
+**Use case**: Matching between two transactions for a credit transaction.
+
+>Example: 
+>Authorized transaction: A customer makes a purchase in an online store and pays with their card. The transaction is authorized and the amount is debited from the customer's account.
+>
+>Cancellation or refund: The customer later decides to return the purchased item or an error occurs during delivery. The retailer then carries out a cancellation or refund to return the amount to the customer.
+>
+>When matching these two transactions, the original authorized transaction is linked to the credit note for the refund. This makes it clear that the refund is related to the original transaction and that the amount was refunded correctly.
+>
+>In this way, the two transactions can be tracked. 
 
