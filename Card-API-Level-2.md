@@ -4,4 +4,11 @@
 
 # Use Cases
 
+| Identifier | Description |
+| -------- | ------- |
+| PFM/BFM | Everything from level 1, plus consideration of account-based transactions. |
+| Card overview | Everything from level 1, plus more extensive information on card account data. |
+| Expense Management | At least for smaller companies / simpler company structures, level 2 should be sufficient to enable this use case. |
+
+
 # Annotations
