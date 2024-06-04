@@ -8,3 +8,5 @@ In this scenario, it is also possible to communicate via different levels:
 
 * Data provider supports higher level<br>In this case, the proxy filters all undefined fields of the level and the TPP receives all data as defined in its level.
 * Data provider supports lower level<br>In this case, the proxy fills in the missing fields with dummy data. In this way, the TPP receives a data structure with the expected fields. Caution: This response still only contains the information content of the level supported by the data provider.
+
+![API-Implementation](https://github.com/swissfintechinnovations/ca-card/assets/141315380/3fd7c261-ace3-4ac8-8f96-8b2cbc589329)
