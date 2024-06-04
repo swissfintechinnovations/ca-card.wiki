@@ -10,7 +10,7 @@
 - [Card API Level 2](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-2)
 - [Card API Level 3](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-3)
 - [Use of this spec](https://github.com/swissfintechinnovations/ca-card/wiki/Use-of-this-spec)
-- [Appendix: Basic understanding of the card business](https://github.com/swissfintechinnovations/ca-card/wiki/Appendix:-Basic-understanding-of-the-card-business)
+- [Appendix: Basic understanding of the card business](https://github.com/swissfintechinnovations/ca-card/wiki/Appendix)
 
 **Version Management**
 - [Planning](https://github.com/swissfintechinnovations/ca-card/wiki/Planning)
