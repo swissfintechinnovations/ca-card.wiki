@@ -63,6 +63,7 @@ Uses the prepaid, debit or credit card as a means of payment.
 # Use cases for transaction processing and mapping in Card API (OUT OF REVIEW SCOPE)
 
 ## Authorization and transaction standard
+
 **Authorization**: involves the process of authorizing financial transactions by verifying the user's identity and confirming authorization for the transaction. This includes the verification of account information, security features and other relevant data to ensure that the transaction is legitimate and can be executed within the usable spending limit. 
 
 **Transaction**: Transaction (booking) describes the actual execution of the financial transaction. This includes payments to third parties (e.g. merchants), the transfer of funds between accounts or other financial activities. The transaction is processed according to the user's authorized instructions and all relevant information is logged and secured.
@@ -70,10 +71,15 @@ Uses the prepaid, debit or credit card as a means of payment.
 **Matching**: The API user does not have to worry about matching for this use case. Authorization and transaction are mapped via the status of the Transactions entity. There are separate identifiers for authorization and transaction.
 
 ## Reservation and transaction
+
 Matching between authorization, update and transaction
+
 **Reservation**: A reservation is a temporary blocking of funds in an account for a specific transaction. In the case of a reservation, the amount is temporarily deducted from the available balance to ensure that sufficient funds are available for the transaction before it is actually carried out.
+
 **Authorization**: Authorization is carried out to confirm the authorization for the reservation and to ensure that the transaction is legitimate.
+
 **Update**: Updates may occur during the reservation period, e.g. if the status of the transaction changes or additional information is required.
+
 **Transaction**: The actual transaction takes place when the reservation is released and the money is actually transferred
 
-
+**Matching**: Matching of an authorization to the corresponding entry for the update and finally to the transaction (booking).
