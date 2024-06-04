@@ -4,7 +4,9 @@
 
 #Use Cases
 
-
+| Identifier | Description |
+| -------- | ------- |
+| &nbsp; | All Level 1 + 2 use cases, plus more structuring options, i.e. end customers can map internal structures (organizational units) and contracts, for example. |
 
 # Remarks
 
