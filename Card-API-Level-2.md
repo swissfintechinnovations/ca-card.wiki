@@ -11,4 +11,6 @@
 | Expense Management | At least for smaller companies / simpler company structures, level 2 should be sufficient to enable this use case. |
 
 
-# Annotations
+# Remarks
+
+none so far
