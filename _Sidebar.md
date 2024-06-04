@@ -5,11 +5,13 @@
 - [Overview](https://github.com/swissfintechinnovations/ca-card/wiki/Overview)
 - [Use Cases](https://github.com/swissfintechinnovations/ca-card/wiki/Use-Cases)
 - [Workflows](https://github.com/swissfintechinnovations/ca-card/wiki/Workflows)
-- [Swagger Editor](https://github.com/swissfintechinnovations/ca-card/wiki/Swagger-Editor)
 
 - [Card API Level 1](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-1)
 - [Card API Level 2](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-2)
 - [Card API Level 3](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-3)
+
+- [Swagger Editor](https://github.com/swissfintechinnovations/ca-card/wiki/Swagger-Editor)
+
 
 **Version Management**
 - [Planning](https://github.com/swissfintechinnovations/ca-card/wiki/Planning)
