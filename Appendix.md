@@ -84,14 +84,14 @@ Matching between authorization, update and transaction
 
 **Matching**: Matching of an authorization to the corresponding entry for the update and finally to the transaction (booking).
 
-*Beispiel*: Einkauf von Flugtickets bei einer Fluggesellschaft
-Ein Kunde bucht online Flugtickets bei einer Fluggesellschaft und gibt seine Kreditkartendaten ein. Die Autorisierung erfolgt, um sicherzustellen, dass der Kunde über ausreichende Mittel auf seinem Konto verfügt und die Transaktion legitim ist.
+>**Beispiel**: Einkauf von Flugtickets bei einer Fluggesellschaft
+>Ein Kunde bucht online Flugtickets bei einer Fluggesellschaft und gibt seine Kreditkartendaten ein. Die Autorisierung erfolgt, um sicherzustellen, dass der Kunde über ausreichende Mittel auf seinem Konto verfügt und die Transaktion legitim ist.
 
-In einigen Fällen kann eine Buchung für Flugtickets in Teilzahlungen aufgeteilt werden, aber letzt-endlich nur eine einzelne Buchung erfolgen. Jede Teilzahlung wird als separate autorisierte Transak-tion angezeigt, bevor sie zu einer einzigen endgültigen Buchung zusammengefasst wird. Kunden können auch ihre Buchungen stornieren oder ändern, was dazu führen kann, dass autorisierte Transaktionen erstattet und neu autorisiert werden müssen. Dies kann zu mehreren autorisierten Transaktionen führen, bevor die endgültige Buchung abgeschlossen ist.
+>In einigen Fällen kann eine Buchung für Flugtickets in Teilzahlungen aufgeteilt werden, aber letzt-endlich nur eine einzelne Buchung erfolgen. Jede Teilzahlung wird als separate autorisierte Transak-tion angezeigt, bevor sie zu einer einzigen endgültigen Buchung zusammengefasst wird. Kunden können auch ihre Buchungen stornieren oder ändern, was dazu führen kann, dass autorisierte Transaktionen erstattet und neu autorisiert werden müssen. Dies kann zu mehreren autorisierten Transaktionen führen, bevor die endgültige Buchung abgeschlossen ist.
 
-Transaktion (Buchung): Sobald alle vorherigen Schritte abgeschlossen sind, wird die eigentliche Bu-chung durchgeführt. Der Geldbetrag wird vom Konto des Kunden abgebucht und auf das Konto des Händlers überwiesen.
+>Transaktion (Buchung): Sobald alle vorherigen Schritte abgeschlossen sind, wird die eigentliche Bu-chung durchgeführt. Der Geldbetrag wird vom Konto des Kunden abgebucht und auf das Konto des Händlers überwiesen.
 
-In solchen Fällen ist es wichtig, sicherzustellen, dass die autorisierten Transaktionen mit der endgül-tigen Buchung übereinstimmen und zur Buchung zugeordnet werden können.
+>In solchen Fällen ist es wichtig, sicherzustellen, dass die autorisierten Transaktionen mit der endgül-tigen Buchung übereinstimmen und zur Buchung zugeordnet werden können.
 
 ## xxx
 
