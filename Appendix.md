@@ -39,3 +39,25 @@ Depending on the provider, some roles might be covered by the same organization.
 ## Embosser:
 * Is producing the physical card upon request of the card issuer.
 * Has a contract with the card issuer. 
+
+# Role model for processing transactions (OUT OF REVIEW SCOPE)
+
+Several players are needed to enable cashless payments: 
+
+## Payment Scheme
+A company that offers card products and services and defines the associated card brands 
+associated card brands, processing rules and fee structures (interchange and payment scheme fees). It also controls the standards and handles the central processing of card transactions such as authorization, clearing and settlement.
+
+## Acquirer
+The bank or institution with a contractual business relationship with the merchant, which settles the card transaction data submitted by the merchant with the respective card issuer via the corresponding payment scheme.
+
+## Merchant 
+Physical points of sale (POS), virtual web stores (e-commerce) or ATMs that accept card payments.
+
+## Issuer
+The card issuer manages the card accounts of its customers, authorizes card transactions and guarantees the acquirer the settlement of valid card transactions.
+
+## Cardholder
+Uses the prepaid, debit or credit card as a means of payment.
+
+# Use cases for transaction processing and mapping in Card API (OUT OF REVIEW SCOPE)
