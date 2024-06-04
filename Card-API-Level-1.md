@@ -17,3 +17,5 @@ Transactions can include various types of payments, such as retail purchases, on
 | Card overview| Aggregation of cards and associated tokens from different issuers for display<br>Restriction: Structure of cards in an account or customer relationship is not easily traceable     |
 
 # Remarks
+
+none so far
