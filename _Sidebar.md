@@ -7,6 +7,10 @@
 - [Workflows](https://github.com/swissfintechinnovations/ca-card/wiki/Workflows)
 - [Swagger Editor](https://github.com/swissfintechinnovations/ca-card/wiki/Swagger-Editor)
 
+- [Card API Level 1](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-1)
+- [Card API Level 2](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-2)
+- [Card API Level 3](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-3)
+
 **Version Management**
 - [Planning](https://github.com/swissfintechinnovations/ca-card/wiki/Planning)
 - [Roadmap](https://github.com/swissfintechinnovations/ca-card/wiki/Roadmap)
