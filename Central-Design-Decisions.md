@@ -3,6 +3,10 @@ The specification of the Card API is structured in different maturity levels, i.
 
 The levels build on each other. This means that level 1 supports the least functionality, but also requires the least information for use. Level 3 offers broader functionality with additional endpoints, but must also be used with complete data on the person/card/account. As the levels build on each other, it is also possible to communicate to lower levels via a proxy that filters the corresponding fields. For example, a data provider can have implemented level 3, but the proxy or end user can only map level 1 information and still receive corresponding responses for level 1.
 
+Please note that the three-tiered approach does not reflect the three card types, but different use cases as described below.
+
+![API Structure](https://github.com/swissfintechinnovations/ca-card/blob/4a1b6198464dbe7877092c3109ae6dcfb84548ba/Card-API.png)
+
 # Name patterns for parameters
 
 ## Differentiation between *code / *reference / *id
