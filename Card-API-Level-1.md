@@ -11,10 +11,15 @@ Transactions can include various types of payments, such as retail purchases, on
 
 # Use Cases
 
-| Month    | Savings |
+| Identifier | Description |
 | -------- | ------- |
-| January  | $250    |
-| February | $80     |
-| March    | $420    |
+| PFM/BFM | Aggregation of transactions for cards from different issuers to make evaluations on spending behavior, budget, ecological footprint or more.
+
+Limitation: Account-based transactions are not taken into account
+
+Challenge with these endpoints: incomplete view of card account transactions |
+| Card overview| Aggregation of cards and associated tokens from different issuers for display
+
+Restriction: Structure of cards in an account or customer relationship is not easily traceable     |
 
 # Remarks
