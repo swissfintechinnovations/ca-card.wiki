@@ -5,7 +5,7 @@ The levels build on each other. This means that level 1 supports the least funct
 
 Please note that the three-tiered approach does not reflect the three card types, but different use cases as described below.
 
-![API Structure](https://github.com/swissfintechinnovations/ca-card/blob/4a1b6198464dbe7877092c3109ae6dcfb84548ba/Card-API.png)
+![API Structure](https://github.com/swissfintechinnovations/ca-card/assets/116151702/f93b82c3-eba7-42db-9aac-f7e34037f936)
 
 # Name patterns for parameters
 
