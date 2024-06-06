@@ -18,7 +18,7 @@ Matching transactions retrieved via Card API with debit card transactions which 
 The Card API only provides card transactions and from Level 2 upwards on the card account as well. Please note that this card account is not equivalent to the bank account.
 
 # Provider and User of the API
-* Provider: It is expected that the Card API will mainly be offered by Card Service Providers. Other providers are also free to offer the API (e.g. issuers or card issuing banks directly) as long as they can meet the requirements of the API specifications (e.g. provide mandatory fields).
+* Provider: All organizations which are able to implement API endpoints which meet the requirements of the Common API Card API specifications (e.g. provide mandatory fields) can act as provider. It is expected that most often Card Service Providers will act at least as technical providers of the Card API.
 * User: The Card API primarily targets Open Finance Use Cases described within each of the foreseen levels (i.e. level 1 to 3). The Card API is suitable for direct integration between Card Service Providers and third parties needing card data to enable new services or further develop existing use cases.
 
 Using the Card API for integrating Card Service Providers with distribution partners or issuers is not the main focus, as more detailed information and further enhanced use cases are usually required. 
