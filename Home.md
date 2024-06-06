@@ -5,7 +5,7 @@
 
 Welcome to the ca-card wiki! Please use the <b>menu to the right</b> to navigate through the available content.
 
-The content of the Operational Guide offer additional insights into the SFTI Common API Card API. It outlines the scope, key design decisions, entities within each of the 3 API levels, and provides practical implementation guide-lines. 
+The content of the **Operational Guide** offers additional insights into the SFTI Common API Card API. It outlines the scope, key design decisions, entities within each of the 3 API levels, and provides practical implementation guide-lines. 
 Additionally, it includes brief descriptions of the main parties playing crucial roles in the payment card industry. This brief description is designed to support users who may be less familiar with the payment card field by providing a common understanding of naming conventions and API parameters, rather than offering a comprehensive explanation of the Card API.
 
 
