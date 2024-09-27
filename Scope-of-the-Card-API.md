@@ -16,7 +16,9 @@ The primary focus for developing the Card API specification was on the Mastercar
 * Only financial transactions are covered (i.e., no PIN changes, balance inquiries, or status checks).
 
 Matching transactions retrieved via Card API with debit card transactions which are accessible on the bank account via the XS2A API is not actively supported. 
-The Card API only provides card transactions and from Level 2 upwards on the card account as well. Please note that this card account is not equivalent to the bank account.
+The Card API only provides card transactions and from Level 2 upwards on the card account as well. Please note that this card account is not equivalent to the bank account. 
+The current data model allows only one card account to be linked to a card and the card account will be linked to the main bank account for the card.
+ATM Futura transactions which are debited to a different bank account will not be included in the API to maintain consistency between the balance and the sum of transactions.
 
 # Provider and User of the API
 * Provider: it refers to the technical provider of the data which can rely on the Card API to allow a user to retrieve such information. Any organization capable of implementing API endpoints that comply with the Common API Card API specifications (e.g., providing mandatory fields) can serve as a provider. It is expected that most often Card Service Providers will act at least as technical providers of the Card API. It is important to note that the approval of the data owner, i.e., the issuer, is a prerequisite for any party to act as  Card API provider. 
