@@ -17,6 +17,7 @@ The primary focus for developing the Card API specification was on the Mastercar
 
 Matching transactions retrieved via Card API with debit card transactions which are accessible on the bank account via the XS2A API is not actively supported. 
 The Card API only provides card transactions and from Level 2 upwards on the card account as well. Please note that this card account is not equivalent to the bank account. 
+
 The current data model allows only one card account to be linked to a card and the card account will be linked to the main bank account for the card.
 ATM Futura transactions which are debited to a different bank account will not be included in the API to maintain consistency between the balance and the sum of transactions.
 
