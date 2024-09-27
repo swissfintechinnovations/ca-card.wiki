@@ -1,13 +1,14 @@
 # Card types covered with the Card API
 In scope:
-* Debit
-* Credit
-* Prepaid
+* Debit Cards
+* Credit Cards
+* Prepaid Cards
+* Deposit Cards and Loyalty Cards (provision of these cards is at the discretion of the data provider)
 
 Ouf of scope:
-* Deposit cards or non-Scheme-based cards (e.g.loyalty cards) 
+* Loyalty Cards with non-Scheme-based payment functionalities
 
-The focus for creating the Card API specification was on the Mastercard and Visa schemes. However, the standard is open to other schemes as well and feedback that gives hints on necessary adaptations will be implemented.
+The primary focus for developing the Card API specification was on the Mastercard and Visa schemes. However, the standard is designed to be inclusive of other schemes as well. Feedback that suggests necessary adaptations will be considered and implemented.
 
 # Transaction types covered with the Card API
 * All transactions authorized or settled via a payment card (given that the card type is in scope of this API)
