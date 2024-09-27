@@ -9,7 +9,7 @@ The term “card tokens” refers to the DPAN (Digital Primary Account Number) o
 ## “transactions” resource
 The term “transactions” refers to payments made with physical or virtual cards or with card tokens. These transactions are displayed on the cardholder's account and include all authorized and recorded payments entered by the cardholder.
 
-Transactions can include various types of payments, such as retail purchases, online payments, transfers between accounts, etc. Each transaction is authorized and recorded, which means that it has been approved by the cardholder and the payment amount has been debited from the cardholder's account.
+Transactions can include various types of payments, such as retail purchases, online payments, transfers between accounts, etc. Each transaction undergoes authorization and clearing, meaning it has been approved by the cardholder and the payment amount has been debited from the cardholder's account. At present, only financially relevant transactions are within scope. Declined authorizations and non-financial authorizations may be included at a later stage if the need arises.
 
 # Use Cases
 
