@@ -19,8 +19,9 @@ Matching transactions retrieved via Card API with debit card transactions which 
 The Card API only provides card transactions and from Level 2 upwards on the card account as well. Please note that this card account is not equivalent to the bank account.
 
 # Provider and User of the API
-* Provider: All organizations which are able to implement API endpoints which meet the requirements of the Common API Card API specifications (e.g. provide mandatory fields) can act as provider. It is expected that most often Card Service Providers will act at least as technical providers of the Card API.
-* User: The Card API primarily targets Open Finance Use Cases described within each of the foreseen levels (i.e. level 1 to 3). The Card API is suitable for direct integration between Card Service Providers and third parties needing card data to enable new services or further develop existing use cases.
+* Provider: it refers to the technical provider of the data which can rely on the Card API to allow a user to retrieve such information. Any organization capable of implementing API endpoints that comply with the Common API Card API specifications (e.g., providing mandatory fields) can serve as a provider. It is expected that most often Card Service Providers will act at least as technical providers of the Card API. It is important to note that the approval of the data owner, i.e., the issuer, is a prerequisite for any party to act as  Card API provider. 
+
+* User: The target user group of the Card API are third parties (e.g. fintechs) who can do business and/or enable new services based on the data retrieved via Card API (depending on the Level 1, 2 or 3 they have been enabled for). Direct usage of the API by end-customers is not foreseen. The user journey can be different depending on the requirements for data access defined by the provider and the established connectivity (e.g. via a hub vs. direct).
 
 Using the Card API for integrating Card Service Providers with distribution partners or issuers is not the main focus, as more detailed information and further enhanced use cases are usually required. 
 
