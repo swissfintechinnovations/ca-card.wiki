@@ -8,7 +8,7 @@ Please **do not** modify the name of this page ('Roadmap'). SFTI's GitHub infras
 
 ### Release v1.0.0 -- latest
 
-First public version of the standardized Card API, including feedback from the review phase (see [PR #18](https://github.com/swissfintechinnovations/ca-card/pull/18)).Released endpoints with read-only access to transaction and card information for basic use cases:
+First public version of the standardized Card API ([Level 1](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-1), entities of the other levels will be part of a future release), including feedback from the review phase (see [PR #18](https://github.com/swissfintechinnovations/ca-card/pull/18)). Released endpoints with read-only access to transaction and card information for basic use cases:
 
 - GET /cards – Provides a list of cards which match the provided query parameters
 - GET /cards/{cardId} – Provides a single card which matches the cardId
