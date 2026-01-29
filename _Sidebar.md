@@ -1,6 +1,9 @@
 **Wiki**
 - [Home](https://github.com/swissfintechinnovations/ca-card/wiki)
 
+**Card API Specification Guidelines**
+- [Level Specification Conventions](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-Specification-Conventions)
+
 **Operational Guide**
 - [Scope of the Card API](https://github.com/swissfintechinnovations/ca-card/wiki/Scope-of-the-Card-API)
 - [Central Design Decisions](https://github.com/swissfintechinnovations/ca-card/wiki/Central-Design-Decisions)
