@@ -46,6 +46,8 @@ paths:
     get:
       ...
       x-api-level: 2
+      tags:
+        - xxx
       parameters:
         - in: query
           name: new_query_parameter
