@@ -1,7 +1,7 @@
 To streamline efforts and ensure maintainability we use a single source of Card API Specification file containing all information (`src/CardInfoAPI.yaml`) and build different specification files for level 1 and 2 on root serving as a implementation refernce. To achive a smooth handling, we introduce the OpenAPI extensions `x-api-level` and `x-required` in our source specification files (all files in src/**). This page explains how contributors should use these extensions.
 
 > **TL;DR Summary**  
-> - Use `x-api-level: 2` on endpoint or parameter nodes to mean "Level-2 only (removed from Level 1)".
+> - Use `x-api-level: 2` on tag, endpoint or parameter nodes to mean "Level-2 only (removed from Level 1)".
 > - Use `x-required: 2` on object properties to mean "optional in level 1, required in level 2".
 > - Prefer keeping properties present in all levels and use `x-required: 2` over removing them entirely with `x-api-level`, unless removal is truly required.
 
