@@ -19,7 +19,7 @@ After bundling, we also strip these markers so final specs are clean.
 **What it means**  
 `x-api-level` indicates that a node is intended for a certain API level. No extension means the node is present in all level (default case).
 > [!WARNING]  
-> Altough the `x-api-level` extension could be used on any node to filter out specific nodes, we encourage you to use this extension only on endpoint and (request) parameter level. Do not use `x-api-level` on schema level to ensure compliance of the card level structure approach.
+> Altough the `x-api-level` extension could be used on any node to filter out specific nodes, we encourage you to use this extension only on tag, endpoint and (request) parameter level. Do not use `x-api-level` on schema level to ensure compliance of the card level structure approach.
 
 **Our convention:**  
 - Nodes without x-api-level are available in all levels. This has the same effect as `x-api-level: 1` but for mainainability reasons we prefer using the implicit default case.
