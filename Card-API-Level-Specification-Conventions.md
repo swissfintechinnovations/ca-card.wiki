@@ -176,16 +176,6 @@ CardDetails:
       $ref: ./InitialIssuingDate.yaml
 ```
 
-## DO NOT ADAPT FOR OAS
-_Invalid Example_
-```yaml
-DontDo:
-  type: object
-  properties:
-    prop1:
-      required: true   # invalid OAS syntax
-      $ref: ./Prop1.yaml
-```
 ## Review
 To validate your changes, please create a pull request, a pull request draft or run the bundle worflow on your branch. Review
 - Check /cardIinfoAPI-level1.yaml to ensure Level 2 nodes are removed.
