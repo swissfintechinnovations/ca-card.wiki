@@ -1,6 +1,6 @@
 # Model
 
-![Card-API_Level3](https://github.com/swissfintechinnovations/ca-card/assets/141315380/8f247ec2-2726-4fb1-8441-ff417af68d8b)
+![Card-API_Level2](https://github.com/user-attachments/assets/1143b0d0-d521-4ce1-b7ee-e5e89d3c3ac3)
 
 # Use Cases
 
@@ -11,3 +11,4 @@
 # Remarks
 
 none so far
+
