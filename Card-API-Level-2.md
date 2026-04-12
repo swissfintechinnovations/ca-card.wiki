@@ -26,6 +26,7 @@ tbd
 | -------- | ------- |
 | &nbsp; | All Level 1 use cases, plus more structuring options, i.e. end customers can map internal structures (organizational units) and contracts, for example. |
 
+
 # Remarks
 
 none so far
