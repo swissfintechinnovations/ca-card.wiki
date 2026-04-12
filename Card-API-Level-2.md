@@ -24,7 +24,8 @@ tbd
 
 | Identifier | Description |
 | -------- | ------- |
-| &nbsp; | All Level 1 use cases, plus more structuring options, i.e. end customers can map internal structures (organizational units) and contracts, for example. |
+| PFM/BFM | Everything from level 1, plus consideration of account-based transactions. |
+| Card overview | Everything from level 1, plus more extensive information on card account data. |
 
 
 # Remarks
