@@ -10,15 +10,15 @@ The term “card tokens” refers to the DPAN (Digital Primary Account Number) o
 The term “transactions” refers to payments made with physical or virtual cards or with card tokens. These transactions are displayed on the cardholder's account and include all authorized and recorded payments entered by the cardholder.
 Transactions can include various types of payments, such as retail purchases, online payments, transfers between accounts, etc. Each transaction undergoes authorization and clearing, meaning it has been approved by the cardholder and the payment amount has been debited from the cardholder's account. At present, only financially relevant transactions are within scope. Declined authorizations and non-financial authorizations may be included at a later stage if the need arises.
 ## “card-accounts” resource
-tbd
+The term “card-accounts” refers to the account on which card-related transactions are recorded, settled and managed. Depending on the card product, this can be a debit or credit account used for billing, balance management and repayment. A “card-account” provides the financial context for one or more cards and serves as the basis for statements, balances and other account-related information.
 ## “person” resource
-tbd
+The term “person” refers to a natural person associated with the card product ecosystem, such as a cardholder, account holder, joint holder or other entitled party. This resource contains the personal master data required to identify and manage that person in relation to cards, card-accounts and contracts. A single person may be linked to multiple cards, accounts or contractual relationships.
 ## “statements” resource
-tbd
+The term “statements” refers to periodic account statements generated for a card-account. These statements summarize financially relevant information for a defined billing period, such as transactions, fees, interest, repayments and balances. Statements can be provided in electronic or other formats and may only exist where the corresponding card product supports statement generation.
 ## “card-contracts” resource
-tbd
+The term “card-contracts” refers to the contractual agreements governing the issuance and use of cards and their related card-accounts. A “card-contract” defines the legal and commercial framework of the product relationship, for example the applicable terms, fees, limits, liability rules and product conditions. Depending on the setup, one contract can be associated with one or more persons and one or more card-accounts.
 ## “card-accountbundles” resource
-tbd
+The term “card-accountbundles” refers to logical groupings of card-accounts that belong together from a product, contractual or operational perspective. This resource can be used to represent bundled account structures, for example where several card-accounts are managed as part of the same product offering or package. If supported by the data provider, “card-accountbundles” may also be used to model hierarchical bundle structures.
 
 # Use Cases
 
