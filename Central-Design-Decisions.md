@@ -18,3 +18,10 @@ The parameter names allow an easy recognition of the type of underlying identifi
 * *Id: technical identifier for an instance of a resource which is always in the UUID format. It is used for direct access to a resource instance in an API endpoint. The UUIDs follow a standardized pattern, are assigned by the data provider and are not guaranteed to be unique across data providers. The method by which a user obtains access to the id can vary depending on the provider (e.g., as part of the consent flow).
 * *Reference: functional identifier for an instance of a resource that can also be known by an end cus-tomer, is a generic string without a standardized format 
 * *Code: identifier for an instance of a resource, can be mapped to a name in a finite set of values, is a generic string without a standardized format
+
+# Supported character sets
+The attributes in the ca-card standard which are defined with a general String datatype, support at least the characters defined in the global SFTI Common API standard.
+Please refer to the definition in the Common API wiki: https://github.com/swissfintechinnovations/.github/wiki/Character-Set
+
+API Providers are however free to use additional characters.
+API Consumers are advised to use a flexible implementation for handling the additional characters. 
