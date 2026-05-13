@@ -1,6 +1,7 @@
 # Model
 
-![Card-API_Level2](https://github.com/user-attachments/assets/1143b0d0-d521-4ce1-b7ee-e5e89d3c3ac3)
+![Card-API_Level2](https://github.com/user-attachments/assets/59600f83-d991-4fa0-9640-25cbcdde1d03)
+
 
 ## “cards” resource
 The term “cards” refers to both physical and virtual credit or debit cards issued by banks or financial institutions. Physical cards are the traditional plastic cards that holders carry with them. Virtual cards, on the other hand, only exist in digital form and are often used for online payments. These virtual cards have a card number, expiration date and security code like physical cards.
