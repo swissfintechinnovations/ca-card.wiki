@@ -26,6 +26,7 @@ The term “card-accountbundles” refers to logical groupings of card-accounts 
 | -------- | ------- |
 | PFM/BFM | Everything from level 1, plus consideration of account-based transactions. |
 | Card overview | Everything from level 1, plus more extensive information on card account data. |
+| Expense Management | Share data with expense management providers including structuring options, i.e. end customers can map internal structures (organizational units) and contracts, for example. |
 
 
 # Remarks
