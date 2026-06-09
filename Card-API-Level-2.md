@@ -1,7 +1,6 @@
 ## Model
 
-![Card-API_Level2](https://github.com/user-attachments/assets/59600f83-d991-4fa0-9640-25cbcdde1d03)
-
+<img width="592" height="482" alt="cardInfo model-Level 2-20260513" src="https://github.com/user-attachments/assets/9dca666a-508c-456d-833e-72dd1b1c912e" />
 
 ### “cards” resource
 
