@@ -9,6 +9,7 @@
 - [Central Design Decisions](https://github.com/swissfintechinnovations/ca-card/wiki/Central-Design-Decisions)
 - [Card API Level 1](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-1)
 - [Card API Level 2](https://github.com/swissfintechinnovations/ca-card/wiki/Card-API-Level-2)
+- [Use Case Expense Management](https://github.com/swissfintechinnovations/ca-card/wiki/Use-Case-Expense-Management)
 - [Use of this spec](https://github.com/swissfintechinnovations/ca-card/wiki/Use-of-this-spec)
 - [Appendix](https://github.com/swissfintechinnovations/ca-card/wiki/Appendix)
 
