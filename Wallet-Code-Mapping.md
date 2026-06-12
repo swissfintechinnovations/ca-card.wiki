@@ -1,0 +1,1 @@
+This page will contain the mapping of wallet codes to wallet names. 
