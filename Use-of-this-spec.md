@@ -1,8 +1,12 @@
-# Basics
+## Basics
+
 For direct communication via the Card API, both parties must negotiate the level of the API used and agree on a level. 
-# Direct communication
+
+## Direct communication
 If only GET requests are used, it is possible that the sender supports a higher level of the API.  In this case, the recipient must ignore additional information in the response.
-# Communication via proxy
+
+## Communication via proxy
+
 In practice, communication is often redirected via third parties, so-called proxies. An example of such an implementation would be the bLink platform of SIX. A proxy supports all levels of the API and leaves the selection of the level to the communicating entities. The selection of the level determines the information content of the delivered data.
 In this scenario, it is also possible to communicate via different levels:
 
